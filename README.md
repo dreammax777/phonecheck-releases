@@ -16,7 +16,7 @@
 
 已經在用的人不必重新下載：到程式的「設定」→「檢查更新」，有新版時按「立即更新」，程式會自動下載、安裝並重新開啟。
 
-每一版改了什麼，都寫在 [發布頁](https://github.com/dreammax777/phonecheck-releases/releases)。
+每一版改了什麼，都寫在 [發布頁](https://github.com/dreammax777/phonecheck-releases/releases)；2.2.2 起也可以在程式裡看：「設定」→「檢查更新」→「更新日誌」，或點視窗右下角的版本號。
 
 ## 其他
 
